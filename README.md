@@ -5,10 +5,10 @@
 <img src="docs/demo.svg" width="860" alt="Four tabs in a right-to-left page. The right arrow key moves focus to the left, and mirrorkeys reports: error, RTL only, Right and Left are swapped.">
 
 ```sh
-npx mirrorkeys http://localhost:3000
+npx github:oriebalzyuot96/mirrorkeys http://localhost:3000
 ```
 
-No setup and no test to write. It uses the Chrome or Edge you already have.
+No setup and no test to write. It uses the Chrome or Edge you already have. To keep it in a project: `npm install --save-dev github:oriebalzyuot96/mirrorkeys`.
 
 [العربية](#بالعربي) · [What it checks](#what-it-checks) · [In your tests](#in-your-playwright-tests) · [GitHub Action](#github-action) · [Limits](#limits)
 
@@ -105,7 +105,7 @@ The report is added to the job summary.
 القاعدة وحدة: **السهم بيروح وين ما بيأشر على الشاشة.**
 
 ```sh
-npx mirrorkeys http://localhost:3000
+npx github:oriebalzyuot96/mirrorkeys http://localhost:3000
 ```
 
 إذا الصفحة العربية إلها عنوان لحالها، زيدوا `--rtl-url`. الأداة بتكبس أزرار حقيقية، فاستعملوها على صفحة تجربة مش على بيانات حقيقية.

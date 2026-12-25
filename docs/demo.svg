@@ -21,7 +21,7 @@
 <text x="472" y="159" font-size="18" fill="#465566">The key points right. Focus goes left.</text>
 <rect x="24" y="206" width="812" height="170" rx="10" fill="#17202b"/>
 <g font-family="ui-monospace, Consolas, monospace" font-size="16" fill="#e6ebf0">
-<text x="46" y="242">$ npx mirrorkeys http://localhost:3000</text>
+<text x="46" y="242">$ mirrorkeys http://localhost:3000</text>
 <g class="out"><text x="46" y="278"><tspan fill="#ff8787">x</tspan> tabs "نظرة عامة"  #tabs</text>
 <text x="78" y="306"><tspan fill="#ff8787">error</tspan> RTL only: Right and Left are swapped: Right moves left.</text>
 <text x="46" y="348" fill="#a9b6c3">1 widget, 1 error, 0 warnings</text></g>
