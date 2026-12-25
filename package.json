@@ -1,0 +1,19 @@
+{
+  "name": "mirrorkeys",
+  "version": "0.1.0",
+  "description": "Presses the keys on your tabs, menus, sliders and calendars in a real browser, in LTR and in RTL, and reports the ones that go the wrong way.",
+  "keywords": ["accessibility", "a11y", "keyboard", "rtl", "arabic", "hebrew", "playwright", "storybook", "aria", "testing"],
+  "license": "MIT",
+  "repository": { "type": "git", "url": "git+https://github.com/oriebalzyuot96/mirrorkeys.git" },
+  "homepage": "https://github.com/oriebalzyuot96/mirrorkeys#readme",
+  "bugs": "https://github.com/oriebalzyuot96/mirrorkeys/issues",
+  "author": "Orieb Alzyuot",
+  "type": "module",
+  "bin": { "mirrorkeys": "src/cli.js" },
+  "exports": { ".": { "types": "./index.d.ts", "default": "./src/index.js" } },
+  "types": "./index.d.ts",
+  "files": ["src", "index.d.ts"],
+  "engines": { "node": ">=20" },
+  "scripts": { "test": "node --test --test-concurrency=1 \"test/*.test.js\"" },
+  "dependencies": { "playwright-core": "^1.66.1" }
+}

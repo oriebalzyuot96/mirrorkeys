@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Broken widgets</title>
+<link rel="stylesheet" href="widgets.css">
+</head>
+<body>
+<h1>Broken widgets</h1>
+
+<section>
+  <h2 id="t">Tabs</h2>
+  <div id="tabs" role="tablist" aria-labelledby="t">
+    <button role="tab" aria-selected="true">Overview</button>
+    <button role="tab" aria-selected="false" tabindex="-1">Billing</button>
+    <button role="tab" aria-selected="false" tabindex="-1">Team</button>
+    <button role="tab" aria-selected="false" tabindex="-1">Settings</button>
+  </div>
+</section>
+
+<section>
+  <h2 id="b">Toolbar</h2>
+  <div id="toolbar" role="toolbar" aria-labelledby="b">
+    <button aria-label="Bold">B</button>
+    <button aria-label="Italic" tabindex="-1">I</button>
+    <button tabindex="-1"><svg width="16" height="16" aria-hidden="true"><circle cx="8" cy="8" r="5" /></svg></button>
+  </div>
+</section>
+
+<section>
+  <h2 id="v">Volume</h2>
+  <div class="track"><span id="volume" role="slider" tabindex="0" aria-labelledby="v" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50"></span></div>
+</section>
+
+<section>
+  <h2>Menu</h2>
+  <button id="file" aria-haspopup="menu" aria-controls="file-menu">File</button>
+  <div id="file-menu" role="menu" aria-label="File" hidden>
+    <div role="menuitem" tabindex="-1">New</div>
+    <div role="menuitem" tabindex="-1" aria-haspopup="menu" aria-controls="share-menu">Share</div>
+    <div id="share-menu" role="menu" aria-label="Share" hidden>
+      <div role="menuitem" tabindex="-1">Email</div>
+      <div role="menuitem" tabindex="-1">Copy link</div>
+    </div>
+    <div role="menuitem" tabindex="-1">Close</div>
+  </div>
+</section>
+
+<section>
+  <h2 id="c">Calendar</h2>
+  <div id="calendar" role="grid" aria-labelledby="c">
+      <div role="row"><span role="gridcell" tabindex="-1">1</span><span role="gridcell" tabindex="-1">2</span><span role="gridcell" tabindex="-1">3</span><span role="gridcell" tabindex="-1">4</span><span role="gridcell" tabindex="-1">5</span><span role="gridcell" tabindex="-1">6</span><span role="gridcell" tabindex="-1">7</span></div>
+      <div role="row"><span role="gridcell" tabindex="-1">8</span><span role="gridcell" tabindex="-1">9</span><span role="gridcell" tabindex="-1">10</span><span role="gridcell" tabindex="0">11</span><span role="gridcell" tabindex="-1">12</span><span role="gridcell" tabindex="-1">13</span><span role="gridcell" tabindex="-1">14</span></div>
+      <div role="row"><span role="gridcell" tabindex="-1">15</span><span role="gridcell" tabindex="-1">16</span><span role="gridcell" tabindex="-1">17</span><span role="gridcell" tabindex="-1">18</span><span role="gridcell" tabindex="-1">19</span><span role="gridcell" tabindex="-1">20</span><span role="gridcell" tabindex="-1">21</span></div>
+      <div role="row"><span role="gridcell" tabindex="-1">22</span><span role="gridcell" tabindex="-1">23</span><span role="gridcell" tabindex="-1">24</span><span role="gridcell" tabindex="-1">25</span><span role="gridcell" tabindex="-1">26</span><span role="gridcell" tabindex="-1">27</span><span role="gridcell" tabindex="-1">28</span></div>
+  </div>
+</section>
+
+<section>
+  <h2 id="r">Files</h2>
+  <div id="files" role="tree" aria-labelledby="r">
+    <div role="treeitem" tabindex="0" aria-expanded="false">src</div>
+    <div role="treeitem" tabindex="-1">README.md</div>
+  </div>
+</section>
+
+<script src="widgets.js"></script>
+<script>
+  setup(false);
+</script>
+</body>
+</html>

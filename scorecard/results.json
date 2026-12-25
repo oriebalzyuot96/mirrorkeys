@@ -1,0 +1,743 @@
+{
+  "date": "2026-12-25",
+  "results": [
+    {
+      "id": "antd",
+      "name": "Ant Design",
+      "version": "6.7.5",
+      "setup": "`ConfigProvider direction`",
+      "right": [
+        {
+          "kind": "tabs",
+          "label": "One",
+          "selector": "#root > div:nth-of-type(1) > div:nth-of-type(1)",
+          "results": {
+            "ltr": {
+              "direction": "ltr",
+              "problems": [
+                {
+                  "rule": "shortcut-taken",
+                  "message": "The widget reacts to Alt and Cmd with an arrow key."
+                }
+              ]
+            },
+            "rtl": {
+              "direction": "rtl",
+              "problems": [
+                {
+                  "rule": "shortcut-taken",
+                  "message": "The widget reacts to Alt and Cmd with an arrow key."
+                }
+              ]
+            }
+          }
+        },
+        {
+          "kind": "slider",
+          "label": "Volume",
+          "selector": "#root > div:nth-of-type(2) > div > div:nth-of-type(4)",
+          "results": {
+            "ltr": {
+              "direction": "ltr",
+              "problems": []
+            },
+            "rtl": {
+              "direction": "rtl",
+              "problems": []
+            }
+          }
+        },
+        {
+          "kind": "menu",
+          "label": "Menu",
+          "selector": "#root > button",
+          "results": {
+            "ltr": {
+              "direction": "ltr",
+              "problems": []
+            },
+            "rtl": {
+              "direction": "rtl",
+              "problems": []
+            }
+          }
+        },
+        {
+          "kind": "tree",
+          "label": "Files",
+          "selector": "#root > div:nth-of-type(3) > div:nth-of-type(2)",
+          "results": {
+            "ltr": {
+              "direction": "ltr",
+              "problems": [],
+              "skipped": "no item could take focus"
+            },
+            "rtl": {
+              "direction": "rtl",
+              "problems": [],
+              "skipped": "no item could take focus"
+            }
+          }
+        }
+      ],
+      "forgot": [
+        {
+          "kind": "tabs",
+          "label": "One",
+          "selector": "#root > div:nth-of-type(1) > div:nth-of-type(1)",
+          "results": {
+            "rtl": {
+              "direction": "rtl",
+              "problems": [
+                {
+                  "rule": "arrow-direction",
+                  "message": "Right and Left are swapped: Right moves left."
+                },
+                {
+                  "rule": "shortcut-taken",
+                  "message": "The widget reacts to Alt and Cmd with an arrow key."
+                }
+              ]
+            }
+          }
+        },
+        {
+          "kind": "slider",
+          "label": "Volume",
+          "selector": "#root > div:nth-of-type(2) > div > div:nth-of-type(4)",
+          "results": {
+            "rtl": {
+              "direction": "rtl",
+              "problems": []
+            }
+          }
+        },
+        {
+          "kind": "menu",
+          "label": "Menu",
+          "selector": "#root > button",
+          "results": {
+            "rtl": {
+              "direction": "rtl",
+              "problems": [
+                {
+                  "rule": "submenu-key",
+                  "message": "The submenu \"Share\" opens with Right, not with Left."
+                },
+                {
+                  "rule": "menu-focus-return",
+                  "message": "Focus did not go back to the button after Escape."
+                }
+              ]
+            }
+          }
+        },
+        {
+          "kind": "tree",
+          "label": "Files",
+          "selector": "#root > div:nth-of-type(3) > div:nth-of-type(2)",
+          "results": {
+            "rtl": {
+              "direction": "rtl",
+              "problems": [],
+              "skipped": "no item could take focus"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "mantine",
+      "name": "Mantine",
+      "version": "9.9.2",
+      "setup": "`DirectionProvider`",
+      "right": [
+        {
+          "kind": "tabs",
+          "label": "Tabs",
+          "selector": "#root > div:nth-of-type(1) > div",
+          "results": {
+            "ltr": {
+              "direction": "ltr",
+              "problems": [
+                {
+                  "rule": "shortcut-taken",
+                  "message": "The widget reacts to Alt and Cmd with an arrow key."
+                }
+              ]
+            },
+            "rtl": {
+              "direction": "rtl",
+              "problems": [
+                {
+                  "rule": "shortcut-taken",
+                  "message": "The widget reacts to Alt and Cmd with an arrow key."
+                }
+              ]
+            }
+          }
+        },
+        {
+          "kind": "slider",
+          "label": "Volume",
+          "selector": "div:nth-of-type(2) > div > div > div > div:nth-of-type(2)",
+          "results": {
+            "ltr": {
+              "direction": "ltr",
+              "problems": []
+            },
+            "rtl": {
+              "direction": "rtl",
+              "problems": []
+            }
+          }
+        },
+        {
+          "kind": "menu",
+          "label": "Menu",
+          "selector": "#root > button",
+          "results": {
+            "ltr": {
+              "direction": "ltr",
+              "problems": []
+            },
+            "rtl": {
+              "direction": "rtl",
+              "problems": []
+            }
+          }
+        },
+        {
+          "kind": "tree",
+          "label": "Files",
+          "selector": "#root > ul",
+          "results": {
+            "ltr": {
+              "direction": "ltr",
+              "problems": []
+            },
+            "rtl": {
+              "direction": "rtl",
+              "problems": []
+            }
+          }
+        }
+      ],
+      "forgot": [
+        {
+          "kind": "tabs",
+          "label": "Tabs",
+          "selector": "#root > div:nth-of-type(1) > div",
+          "results": {
+            "rtl": {
+              "direction": "rtl",
+              "problems": [
+                {
+                  "rule": "arrow-direction",
+                  "message": "Right and Left are swapped: Right moves left."
+                },
+                {
+                  "rule": "shortcut-taken",
+                  "message": "The widget reacts to Alt and Cmd with an arrow key."
+                }
+              ]
+            }
+          }
+        },
+        {
+          "kind": "slider",
+          "label": "Volume",
+          "selector": "div:nth-of-type(2) > div > div > div > div:nth-of-type(2)",
+          "results": {
+            "rtl": {
+              "direction": "rtl",
+              "problems": [
+                {
+                  "rule": "arrow-direction",
+                  "message": "Right and Left are swapped: Right moves left."
+                }
+              ]
+            }
+          }
+        },
+        {
+          "kind": "menu",
+          "label": "Menu",
+          "selector": "#root > button",
+          "results": {
+            "rtl": {
+              "direction": "rtl",
+              "problems": [
+                {
+                  "rule": "submenu-key",
+                  "message": "The submenu \"Share\" opens with Right, not with Left."
+                }
+              ]
+            }
+          }
+        },
+        {
+          "kind": "tree",
+          "label": "Files",
+          "selector": "#root > ul",
+          "results": {
+            "rtl": {
+              "direction": "rtl",
+              "problems": [
+                {
+                  "rule": "tree-key",
+                  "message": "Left does not open \"src\"."
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "mui",
+      "name": "MUI",
+      "version": "9.6.0",
+      "setup": "theme `direction` and the RTL style plugin",
+      "right": [
+        {
+          "kind": "tabs",
+          "label": "Tabs",
+          "selector": "#root > div:nth-of-type(1) > div > div",
+          "results": {
+            "ltr": {
+              "direction": "ltr",
+              "problems": []
+            },
+            "rtl": {
+              "direction": "rtl",
+              "problems": []
+            }
+          }
+        },
+        {
+          "kind": "slider",
+          "label": "Volume",
+          "selector": "#root > div:nth-of-type(2) > span > span:nth-of-type(3) > input",
+          "results": {
+            "ltr": {
+              "direction": "ltr",
+              "problems": []
+            },
+            "rtl": {
+              "direction": "rtl",
+              "problems": []
+            }
+          }
+        },
+        {
+          "kind": "menu",
+          "label": "Menu",
+          "selector": "#root > button",
+          "results": {
+            "ltr": {
+              "direction": "ltr",
+              "problems": []
+            },
+            "rtl": {
+              "direction": "rtl",
+              "problems": []
+            }
+          }
+        },
+        {
+          "kind": "tree",
+          "label": "Files",
+          "selector": "#root > ul",
+          "results": {
+            "ltr": {
+              "direction": "ltr",
+              "problems": []
+            },
+            "rtl": {
+              "direction": "rtl",
+              "problems": []
+            }
+          }
+        }
+      ],
+      "forgot": [
+        {
+          "kind": "tabs",
+          "label": "Tabs",
+          "selector": "#root > div:nth-of-type(1) > div > div",
+          "results": {
+            "rtl": {
+              "direction": "rtl",
+              "problems": [
+                {
+                  "rule": "arrow-direction",
+                  "message": "Right and Left are swapped: Right moves left."
+                }
+              ]
+            }
+          }
+        },
+        {
+          "kind": "slider",
+          "label": "Volume",
+          "selector": "#root > div:nth-of-type(2) > span > span:nth-of-type(3) > input",
+          "results": {
+            "rtl": {
+              "direction": "ltr",
+              "problems": []
+            }
+          }
+        },
+        {
+          "kind": "menu",
+          "label": "Menu",
+          "selector": "#root > button",
+          "results": {
+            "rtl": {
+              "direction": "rtl",
+              "problems": []
+            }
+          }
+        },
+        {
+          "kind": "tree",
+          "label": "Files",
+          "selector": "#root > ul",
+          "results": {
+            "rtl": {
+              "direction": "rtl",
+              "problems": [
+                {
+                  "rule": "tree-key",
+                  "message": "Left does not open \"src\"."
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "radix",
+      "name": "Radix UI",
+      "version": "1.9.1",
+      "setup": "`Direction.Provider`",
+      "right": [
+        {
+          "kind": "tabs",
+          "label": "Tabs",
+          "selector": "#root > div:nth-of-type(1) > div",
+          "results": {
+            "ltr": {
+              "direction": "ltr",
+              "problems": []
+            },
+            "rtl": {
+              "direction": "rtl",
+              "problems": []
+            }
+          }
+        },
+        {
+          "kind": "toolbar",
+          "label": "Format",
+          "selector": "#root > div:nth-of-type(2)",
+          "results": {
+            "ltr": {
+              "direction": "ltr",
+              "problems": []
+            },
+            "rtl": {
+              "direction": "rtl",
+              "problems": []
+            }
+          }
+        },
+        {
+          "kind": "radio group",
+          "label": "Size",
+          "selector": "#root > div:nth-of-type(3)",
+          "results": {
+            "ltr": {
+              "direction": "ltr",
+              "problems": []
+            },
+            "rtl": {
+              "direction": "rtl",
+              "problems": []
+            }
+          }
+        },
+        {
+          "kind": "slider",
+          "label": "Volume",
+          "selector": "#root > span > span:nth-of-type(2) > span",
+          "results": {
+            "ltr": {
+              "direction": "ltr",
+              "problems": []
+            },
+            "rtl": {
+              "direction": "rtl",
+              "problems": []
+            }
+          }
+        },
+        {
+          "kind": "menu",
+          "label": "Menu",
+          "selector": "#root > button",
+          "results": {
+            "ltr": {
+              "direction": "ltr",
+              "problems": []
+            },
+            "rtl": {
+              "direction": "rtl",
+              "problems": []
+            }
+          }
+        }
+      ],
+      "forgot": [
+        {
+          "kind": "tabs",
+          "label": "Tabs",
+          "selector": "#root > div:nth-of-type(1) > div",
+          "results": {
+            "rtl": {
+              "direction": "ltr",
+              "problems": []
+            }
+          }
+        },
+        {
+          "kind": "toolbar",
+          "label": "Format",
+          "selector": "#root > div:nth-of-type(2)",
+          "results": {
+            "rtl": {
+              "direction": "ltr",
+              "problems": []
+            }
+          }
+        },
+        {
+          "kind": "radio group",
+          "label": "Size",
+          "selector": "#root > div:nth-of-type(3)",
+          "results": {
+            "rtl": {
+              "direction": "ltr",
+              "problems": []
+            }
+          }
+        },
+        {
+          "kind": "slider",
+          "label": "Volume",
+          "selector": "#root > span > span:nth-of-type(2) > span",
+          "results": {
+            "rtl": {
+              "direction": "ltr",
+              "problems": []
+            }
+          }
+        },
+        {
+          "kind": "menu",
+          "label": "Menu",
+          "selector": "#root > button",
+          "results": {
+            "rtl": {
+              "direction": "ltr",
+              "problems": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "react-aria",
+      "name": "React Aria",
+      "version": "1.23.0",
+      "setup": "`I18nProvider`",
+      "right": [
+        {
+          "kind": "tabs",
+          "label": "Tabs",
+          "selector": "#root > div:nth-of-type(1) > div:nth-of-type(1)",
+          "results": {
+            "ltr": {
+              "direction": "ltr",
+              "problems": []
+            },
+            "rtl": {
+              "direction": "rtl",
+              "problems": []
+            }
+          }
+        },
+        {
+          "kind": "toolbar",
+          "label": "Format",
+          "selector": "#root > div:nth-of-type(3)",
+          "results": {
+            "ltr": {
+              "direction": "ltr",
+              "problems": [
+                {
+                  "rule": "home-end-missing",
+                  "message": "Home and End do nothing."
+                },
+                {
+                  "rule": "shortcut-taken",
+                  "message": "The widget reacts to Alt and Cmd with an arrow key."
+                }
+              ]
+            },
+            "rtl": {
+              "direction": "rtl",
+              "problems": [
+                {
+                  "rule": "home-end-missing",
+                  "message": "Home and End do nothing."
+                },
+                {
+                  "rule": "shortcut-taken",
+                  "message": "The widget reacts to Alt and Cmd with an arrow key."
+                }
+              ]
+            }
+          }
+        },
+        {
+          "kind": "slider",
+          "label": "Volume",
+          "selector": "div:nth-of-type(2) > div > div > div > input",
+          "results": {
+            "ltr": {
+              "direction": "ltr",
+              "problems": []
+            },
+            "rtl": {
+              "direction": "rtl",
+              "problems": []
+            }
+          }
+        },
+        {
+          "kind": "menu",
+          "label": "Menu",
+          "selector": "#root > button",
+          "results": {
+            "ltr": {
+              "direction": "ltr",
+              "problems": []
+            },
+            "rtl": {
+              "direction": "rtl",
+              "problems": []
+            }
+          }
+        },
+        {
+          "kind": "grid",
+          "label": "Date, December 2026",
+          "selector": "#root > div:nth-of-type(4) > table",
+          "results": {
+            "ltr": {
+              "direction": "ltr",
+              "problems": []
+            },
+            "rtl": {
+              "direction": "rtl",
+              "problems": []
+            }
+          }
+        }
+      ],
+      "forgot": [
+        {
+          "kind": "tabs",
+          "label": "Tabs",
+          "selector": "#root > div:nth-of-type(1) > div:nth-of-type(1)",
+          "results": {
+            "rtl": {
+              "direction": "rtl",
+              "problems": [
+                {
+                  "rule": "arrow-direction",
+                  "message": "Right and Left are swapped: Right moves left."
+                }
+              ]
+            }
+          }
+        },
+        {
+          "kind": "toolbar",
+          "label": "Format",
+          "selector": "#root > div:nth-of-type(3)",
+          "results": {
+            "rtl": {
+              "direction": "rtl",
+              "problems": [
+                {
+                  "rule": "arrow-direction",
+                  "message": "Right and Left are swapped: Right moves left."
+                },
+                {
+                  "rule": "home-end-missing",
+                  "message": "Home and End do nothing."
+                },
+                {
+                  "rule": "shortcut-taken",
+                  "message": "The widget reacts to Alt and Cmd with an arrow key."
+                }
+              ]
+            }
+          }
+        },
+        {
+          "kind": "slider",
+          "label": "Volume",
+          "selector": "div:nth-of-type(2) > div > div > div > input",
+          "results": {
+            "rtl": {
+              "direction": "rtl",
+              "problems": []
+            }
+          }
+        },
+        {
+          "kind": "menu",
+          "label": "Menu",
+          "selector": "#root > button",
+          "results": {
+            "rtl": {
+              "direction": "ltr",
+              "problems": []
+            }
+          }
+        },
+        {
+          "kind": "grid",
+          "label": "Date, December 2026",
+          "selector": "#root > div:nth-of-type(4) > table",
+          "results": {
+            "rtl": {
+              "direction": "rtl",
+              "problems": [
+                {
+                  "rule": "arrow-direction",
+                  "message": "Right and Left are swapped: Right moves left."
+                }
+              ]
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

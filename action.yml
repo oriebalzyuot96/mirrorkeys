@@ -1,0 +1,32 @@
+name: mirrorkeys
+description: Presses the keys on your widgets in a real browser, in LTR and in RTL, and fails on the ones that go the wrong way.
+branding: { icon: repeat, color: blue }
+inputs:
+  urls:
+    description: Addresses or HTML files to check, separated by spaces.
+    required: true
+  args:
+    description: More options for the command, for example "--island --strict".
+    default: ''
+runs:
+  using: composite
+  steps:
+    - uses: actions/setup-node@v4
+      with: { node-version: 22 }
+    - name: Install
+      shell: bash
+      run: npm ci --omit=dev --ignore-scripts --no-audit --no-fund
+      working-directory: ${{ github.action_path }}
+    - name: Check
+      shell: bash
+      env:
+        URLS: ${{ inputs.urls }}
+        ARGS: ${{ inputs.args }}
+        CLI: ${{ github.action_path }}/src/cli.js
+      # The two inputs are split on spaces on purpose. They are never run as code.
+      run: |
+        set -f
+        code=0
+        node "$CLI" $URLS $ARGS --format md --out mirrorkeys.md || code=$?
+        if [ -f mirrorkeys.md ]; then cat mirrorkeys.md | tee -a "$GITHUB_STEP_SUMMARY"; fi
+        exit $code

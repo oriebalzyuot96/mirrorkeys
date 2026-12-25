@@ -1,0 +1,12 @@
+body { font: 16px/1.5 system-ui, sans-serif; max-inline-size: 40rem; margin: 2rem auto; padding-inline: 1rem; color: #1d2733; background: #fff; }
+h1 { font-size: 1.6rem; }
+h2 { font-size: 1rem; margin-block: 1.5rem 0.5rem; }
+button, [role="menuitem"], [role="gridcell"], [role="treeitem"] { font: inherit; padding: 0.4rem 0.8rem; }
+button { border: 1px solid #8794a3; border-radius: 6px; background: #f4f6f8; color: inherit; }
+[role="tablist"], [role="toolbar"], [role="row"] { display: flex; gap: 0.25rem; }
+[aria-selected="true"] { background: #134e8a; color: #fff; }
+.track { position: relative; block-size: 6px; inline-size: 300px; margin-block: 1rem; background: #b8c2cd; border-radius: 3px; }
+[role="slider"] { position: absolute; inset-block-start: -7px; inline-size: 20px; block-size: 20px; margin-inline-start: -10px; border-radius: 50%; background: #134e8a; }
+[role="menu"]:not([hidden]) { inline-size: 12rem; border: 1px solid #8794a3; border-radius: 6px; }
+[role="gridcell"] { inline-size: 1.6rem; text-align: center; }
+:focus-visible { outline: 3px solid #d9480f; outline-offset: 2px; }
