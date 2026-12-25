@@ -2,13 +2,13 @@
 <title id="t">A right arrow key that moves left</title>
 <desc id="d">Four tabs in a right-to-left page. Each press of the right arrow key moves the focus ring to the left. Below, mirrorkeys reports: error, RTL only, Right and Left are swapped.</desc>
 <style>
-.ring{animation:walk 8s infinite steps(1)}
-.key{animation:press 8s infinite steps(1)}
-.out{animation:show 8s infinite steps(1)}
+.ring{animation:walk 5s 1 forwards steps(1)}
+.key{animation:press 5s 1 forwards steps(1)}
+.out{animation:show 5s 1 forwards steps(1)}
 @keyframes walk{0%,12%{transform:translateX(0)}13%,28%{transform:translateX(-190px)}29%,100%{transform:translateX(-380px)}}
 @keyframes press{0%,9%{fill:#f4f6f8}10%,14%{fill:#ffd8a8}15%,25%{fill:#f4f6f8}26%,30%{fill:#ffd8a8}31%,100%{fill:#f4f6f8}}
 @keyframes show{0%,38%{opacity:0}39%,100%{opacity:1}}
-@media (prefers-reduced-motion:reduce){.ring,.key,.out{animation:none}.ring{transform:translateX(-190px)}}
+@media (prefers-reduced-motion:reduce){.ring,.key,.out{animation:none}.ring{transform:translateX(-380px)}}
 </style>
 <rect width="860" height="400" rx="14" fill="#ffffff" stroke="#c5cdd6"/>
 <g font-size="20" fill="#1d2733" text-anchor="middle">
